@@ -1,0 +1,95 @@
+1
+4 5
+W A B C
+W A 2
+W B 6
+A B 1
+A C 7
+B C 3
+W C
+
+1
+3 1
+W A B
+W A 4
+W B
+
+1
+5 6
+Hub N1 N2 N3 N4
+Hub N1 4
+Hub N2 2
+N2 N1 1
+N1 N3 5
+N2 N4 8
+N3 N4 2
+Hub N4
+
+2
+4 5
+W A B C
+W A 4
+W B 2
+A B 1
+A C 5
+B C 3
+
+2
+4 2
+W A B C
+W A 2
+B C 3
+
+2
+5 7
+Depot Z1 Z2 Z3 Z4
+Depot Z1 10
+Depot Z2 3
+Z1 Z2 4
+Z1 Z3 2
+Z2 Z3 6
+Z2 Z4 5
+Z3 Z4 1
+
+3
+5 5
+Confirm Pack Prepare Load Deliver
+Confirm Pack
+Confirm Prepare
+Pack Load
+Prepare Load
+Load Deliver
+
+3
+3 3
+Pack Load Deliver
+Pack Load
+Load Deliver
+Deliver Pack
+
+3
+4 3
+Order Receive Dispatch Archive
+Order Receive
+Receive Dispatch
+Dispatch Archive
+
+4
+3 5
+A 3 5
+B 2 3
+C 4 7
+
+4
+2 2
+A 3 9
+B 4 10
+
+4
+4 7
+O1 3 4
+O2 4 5
+O3 2 3
+O4 5 7
+
+0

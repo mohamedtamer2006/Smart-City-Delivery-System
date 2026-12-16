@@ -1,0 +1,3 @@
+C:/Users/moham/Desktop/FCAI University/3rd Year/1st Semester/Algorithms/Assignment/SmartCityDeliverySystem/cmake-build-debug/CMakeFiles/SmartCityDeliverySystem.dir
+C:/Users/moham/Desktop/FCAI University/3rd Year/1st Semester/Algorithms/Assignment/SmartCityDeliverySystem/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/moham/Desktop/FCAI University/3rd Year/1st Semester/Algorithms/Assignment/SmartCityDeliverySystem/cmake-build-debug/CMakeFiles/rebuild_cache.dir

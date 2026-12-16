@@ -1,0 +1,32 @@
+[
+{
+  "directory": "C:/Users/moham/Desktop/FCAI University/3rd Year/1st Semester/Algorithms/Assignment/SmartCityDeliverySystem/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.2\\bin\\mingw\\bin\\G__~1.EXE -g -std=c++11 -fdiagnostics-color=always -o CMakeFiles\\SmartCityDeliverySystem.dir\\main.cpp.obj -c \"C:\\Users\\moham\\Desktop\\FCAI University\\3rd Year\\1st Semester\\Algorithms\\Assignment\\SmartCityDeliverySystem\\main.cpp\"",
+  "file": "C:/Users/moham/Desktop/FCAI University/3rd Year/1st Semester/Algorithms/Assignment/SmartCityDeliverySystem/main.cpp",
+  "output": "C:/Users/moham/Desktop/FCAI University/3rd Year/1st Semester/Algorithms/Assignment/SmartCityDeliverySystem/cmake-build-debug/CMakeFiles/SmartCityDeliverySystem.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/moham/Desktop/FCAI University/3rd Year/1st Semester/Algorithms/Assignment/SmartCityDeliverySystem/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.2\\bin\\mingw\\bin\\G__~1.EXE -g -std=c++11 -fdiagnostics-color=always -o CMakeFiles\\SmartCityDeliverySystem.dir\\shortest_path.cpp.obj -c \"C:\\Users\\moham\\Desktop\\FCAI University\\3rd Year\\1st Semester\\Algorithms\\Assignment\\SmartCityDeliverySystem\\shortest_path.cpp\"",
+  "file": "C:/Users/moham/Desktop/FCAI University/3rd Year/1st Semester/Algorithms/Assignment/SmartCityDeliverySystem/shortest_path.cpp",
+  "output": "C:/Users/moham/Desktop/FCAI University/3rd Year/1st Semester/Algorithms/Assignment/SmartCityDeliverySystem/cmake-build-debug/CMakeFiles/SmartCityDeliverySystem.dir/shortest_path.cpp.obj"
+},
+{
+  "directory": "C:/Users/moham/Desktop/FCAI University/3rd Year/1st Semester/Algorithms/Assignment/SmartCityDeliverySystem/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.2\\bin\\mingw\\bin\\G__~1.EXE -g -std=c++11 -fdiagnostics-color=always -o CMakeFiles\\SmartCityDeliverySystem.dir\\mst.cpp.obj -c \"C:\\Users\\moham\\Desktop\\FCAI University\\3rd Year\\1st Semester\\Algorithms\\Assignment\\SmartCityDeliverySystem\\mst.cpp\"",
+  "file": "C:/Users/moham/Desktop/FCAI University/3rd Year/1st Semester/Algorithms/Assignment/SmartCityDeliverySystem/mst.cpp",
+  "output": "C:/Users/moham/Desktop/FCAI University/3rd Year/1st Semester/Algorithms/Assignment/SmartCityDeliverySystem/cmake-build-debug/CMakeFiles/SmartCityDeliverySystem.dir/mst.cpp.obj"
+},
+{
+  "directory": "C:/Users/moham/Desktop/FCAI University/3rd Year/1st Semester/Algorithms/Assignment/SmartCityDeliverySystem/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.2\\bin\\mingw\\bin\\G__~1.EXE -g -std=c++11 -fdiagnostics-color=always -o CMakeFiles\\SmartCityDeliverySystem.dir\\task_scheduling.cpp.obj -c \"C:\\Users\\moham\\Desktop\\FCAI University\\3rd Year\\1st Semester\\Algorithms\\Assignment\\SmartCityDeliverySystem\\task_scheduling.cpp\"",
+  "file": "C:/Users/moham/Desktop/FCAI University/3rd Year/1st Semester/Algorithms/Assignment/SmartCityDeliverySystem/task_scheduling.cpp",
+  "output": "C:/Users/moham/Desktop/FCAI University/3rd Year/1st Semester/Algorithms/Assignment/SmartCityDeliverySystem/cmake-build-debug/CMakeFiles/SmartCityDeliverySystem.dir/task_scheduling.cpp.obj"
+},
+{
+  "directory": "C:/Users/moham/Desktop/FCAI University/3rd Year/1st Semester/Algorithms/Assignment/SmartCityDeliverySystem/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.2\\bin\\mingw\\bin\\G__~1.EXE -g -std=c++11 -fdiagnostics-color=always -o CMakeFiles\\SmartCityDeliverySystem.dir\\knapsack.cpp.obj -c \"C:\\Users\\moham\\Desktop\\FCAI University\\3rd Year\\1st Semester\\Algorithms\\Assignment\\SmartCityDeliverySystem\\knapsack.cpp\"",
+  "file": "C:/Users/moham/Desktop/FCAI University/3rd Year/1st Semester/Algorithms/Assignment/SmartCityDeliverySystem/knapsack.cpp",
+  "output": "C:/Users/moham/Desktop/FCAI University/3rd Year/1st Semester/Algorithms/Assignment/SmartCityDeliverySystem/cmake-build-debug/CMakeFiles/SmartCityDeliverySystem.dir/knapsack.cpp.obj"
+}
+]
